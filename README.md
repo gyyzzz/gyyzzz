@@ -18,8 +18,13 @@ I'm a focused on building and maintaining highly reliable, scalable systems.
 - ⚡ Automating toil reduction and operational efficiency
 - ☁️ Experienced with cloud-native architectures and Kubernetes
 
----
+<div align="center">
 
+[![个人简介](https://img.shields.io/badge/-个人简介-FF4785?style=for-the-badge&logo=About.me&logoColor=white)](https://gyyzzz.github.io/about/)
+
+</div>
+
+---
 
 ## 📊 GitHub Stats
 
