@@ -10,15 +10,6 @@
 
 ## 🚀 About Me
 
-I'm a focused on building and maintaining highly reliable, scalable systems.
-
-- 🎯 Ensuring system reliability, availability, and performance
-- 📊 Implementing SLI/SLO/SLA metrics and error budgets
-- 🚨 Building observability platforms and incident response systems
-- ⚡ Automating toil reduction and operational efficiency
-- ☁️ Experienced with cloud-native architectures and Kubernetes
-
-<div align="center">
 
 [![个人简介](https://img.shields.io/badge/-个人简介-FF4785?style=for-the-badge&logo=About.me&logoColor=white)](https://gyyzzz.github.io/about/)
 
